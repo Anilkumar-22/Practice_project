@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Run Python Program') {
             steps {
-                bat 'python program.py'
+                ssh 'python program.py'
             }
         }
     }
